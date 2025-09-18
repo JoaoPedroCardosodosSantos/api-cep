@@ -9,3 +9,4 @@ $method = $_SERVER['REQUEST_METHOD'];
 $params = $_GET;
 
 $controller->processRequest($method, $params);
+?>
