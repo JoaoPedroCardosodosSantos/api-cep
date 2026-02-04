@@ -17,7 +17,7 @@ CREATE TABLE IF NOT EXISTS cep (
 
 -- Inserir alguns registros de exemplo
 INSERT INTO cep (logradouro, bairro, cidade, estado, cep) VALUES
-('Rua das Flores', 'Centro', 'São Paulo', 'SP', '01001-000'),
+('Rua do sol', 'Centro', 'São Paulo', 'SP', '01001-000'),
 ('Av. Brasil', 'Copacabana', 'Rio de Janeiro', 'RJ', '22041-001'),
 ('Rua XV de Novembro', 'Centro', 'Curitiba', 'PR', '80020-310'),
 ('Av. Afonso Pena', 'Centro', 'Belo Horizonte', 'MG', '30130-003'),
