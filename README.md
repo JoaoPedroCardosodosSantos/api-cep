@@ -336,8 +336,7 @@ Durante o desenvolvimento deste projeto, foram aplicados e consolidados conhecim
 
 ## 🚀 Possíveis Melhorias Futuras
 
-Implementação de token (JWT)
-
+* Implementação de token (JWT)
 * Validação de CEP com API externa (ViaCEP)
 * Paginação de resultados
 * Dockerização do projeto
